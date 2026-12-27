@@ -2362,6 +2362,21 @@
       "status": "error",
       "at": "2026-12-26T11:54:03.552863+00:00",
       "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+    },
+    "jamendo:1026106": {
+      "status": "error",
+      "at": "2026-12-27T11:58:30.438126+00:00",
+      "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+    },
+    "jamendo:1041066": {
+      "status": "error",
+      "at": "2026-12-27T11:59:17.775978+00:00",
+      "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+    },
+    "jamendo:1157523": {
+      "status": "error",
+      "at": "2026-12-27T12:00:04.882400+00:00",
+      "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
     }
   },
   "published": []
